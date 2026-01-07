@@ -1,7 +1,5 @@
 Welcome to the Quran-Academy wiki!
 
-# Your Comprehensive Guide to Quranic Learning and Islamic Knowledge
-
 Welcome to the official wiki of Quran Academy—a trusted online resource dedicated to supporting your journey of Islamic learning. Whether you are taking your first steps in reading the Quran, deepening your understanding of Islamic sciences, or seeking guidance as a parent or educator, this wiki is designed to be your companion. Here, you will find accurate, well-structured, and easy-to-understand information curated by scholars and educators.
 
 ## 📚 Our Mission
